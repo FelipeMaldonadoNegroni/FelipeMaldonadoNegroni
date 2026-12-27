@@ -1,55 +1,29 @@
-<h1 align="center">Hi, I'm Felipe 👋</h1>
-<h3 align="center">Data Science & Machine Learning · Python · SQL · AWS</h3>
+# Hi, I'm Felipe
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/felipe-maldonado-ds/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=felipemaldonegroni@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+I'm a Data Science Engineering student at Universidad Andrés Bello, based in Australia. I use **Python, SQL and machine learning** to answer business questions, and I explain what the results can and can't tell you.
 
----
+**Open to junior data scientist and data analyst roles in Australia.**
 
-### About me
+[LinkedIn](https://www.linkedin.com/in/felipe-maldonado-ds/) · [Email](mailto:felipemaldonegroni@gmail.com)
 
-I turn raw data into clear, actionable insights. I work with **Python, SQL, and machine
-learning** to explore data, build predictive models, and ship them as real, production-style
-pipelines — from data ingestion all the way to deployment.
+## Featured project
 
-- 🎓 Studying **Data Science Engineering** at Universidad Andrés Bello (in partnership with **Arizona State University**)
-- 🔭 Currently building an **end-to-end credit risk modeling pipeline on AWS** (S3 + Athena · dbt · XGBoost · FastAPI · Docker)
-- 🌱 Deepening my skills in **AWS, SQL/dbt and MLOps**
-- 💬 Ask me about **Python, machine learning, and data analysis**
-- 📍 Based in **Sydney, Australia** · Open to entry-level Data Analyst / Junior Data Scientist roles
+### [Which loans are likely to default?](https://github.com/FelipeMaldonadoNegroni/credit-risk-pipeline)
 
----
+Reviewing the riskiest 43% of loans with this model catches 68% of the defaults. It goes from 2.26 million raw records to a model behind an API, and it is tested on later loans the model had never seen.
 
-### 🛠️ Tech Stack
+`Python` `SQL` `AWS S3 and Athena` `XGBoost` `SHAP` `FastAPI` `Docker`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<a href="https://github.com/FelipeMaldonadoNegroni/credit-risk-pipeline"><img src="https://raw.githubusercontent.com/FelipeMaldonadoNegroni/credit-risk-pipeline/main/reports/figures/defaults_caught.png" alt="Bar chart: XGBoost catches 68% of defaults, logistic regression 66% and a random pick 43%" width="640"></a>
 
----
+## What I work with
 
-### 🚀 Featured Project
+| | |
+|---|---|
+| **Analysis** | Python, pandas, SQL |
+| **Modelling** | scikit-learn, XGBoost, SHAP |
+| **Data and delivery** | AWS S3, Athena, FastAPI, Docker, GitHub Actions |
 
-**End-to-End Credit Risk Modeling Pipeline** *(in progress)*
-Predicting loan default probability with a production-style pipeline: data ingestion to AWS S3,
-SQL transformations with dbt on Athena, exploratory analysis, an XGBoost model with SHAP
-explainability, served through a FastAPI + Streamlit app, orchestrated with GitHub Actions.
+## What I'm doing now
 
-> 🔗 Repo coming soon — follow along!
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FelipeMaldonadoNegroni&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="160"/>
-</p>
+Building three portfolio projects with real public data: a regression, an experiment and a classification model.
