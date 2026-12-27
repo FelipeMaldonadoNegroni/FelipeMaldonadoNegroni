@@ -6,24 +6,16 @@ I'm a Data Science Engineering student at Universidad Andrés Bello, based in Au
 
 [LinkedIn](https://www.linkedin.com/in/felipe-maldonado-ds/) · [Email](mailto:felipemaldonegroni@gmail.com)
 
-## Featured project
+## What I'm working on
 
-### [Which loans are likely to default?](https://github.com/FelipeMaldonadoNegroni/credit-risk-pipeline)
+Three portfolio projects with real public data, each one ending in a recommendation:
 
-Reviewing the riskiest 43% of loans with this model catches 68% of the defaults. It goes from 2.26 million raw records to a model behind an API, and it is tested on later loans the model had never seen.
+1. A regression model
+2. An analysis of a real experiment
+3. A classification model
 
-`Python` `SQL` `AWS S3 and Athena` `XGBoost` `SHAP` `FastAPI` `Docker`
+They will appear here as I finish them.
 
-<a href="https://github.com/FelipeMaldonadoNegroni/credit-risk-pipeline"><img src="https://raw.githubusercontent.com/FelipeMaldonadoNegroni/credit-risk-pipeline/main/reports/figures/defaults_caught.png" alt="Bar chart: XGBoost catches 68% of defaults, logistic regression 66% and a random pick 43%" width="640"></a>
+## Tools
 
-## What I work with
-
-| | |
-|---|---|
-| **Analysis** | Python, pandas, SQL |
-| **Modelling** | scikit-learn, XGBoost, SHAP |
-| **Data and delivery** | AWS S3, Athena, FastAPI, Docker, GitHub Actions |
-
-## What I'm doing now
-
-Building three portfolio projects with real public data: a regression, an experiment and a classification model.
+Python · pandas · scikit-learn · SQL · Git
